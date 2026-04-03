@@ -1,0 +1,11 @@
+.venv/
+.env
+output_*/
+__pycache__/
+*.pyc
+*.mp3
+*.wav
+*.pdf
+.DS_Store
+*.pid
+*.log
